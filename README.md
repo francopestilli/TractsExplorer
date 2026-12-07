@@ -25,7 +25,7 @@
 
 White matter tracts are the brain's long-range cables. Each one ends in particular patches of cortex, its **endpoints**. TractsExplorer asks a simple question: *what is the cortex at the ends of each tract known to do?*
 
-For each of **61 tracts** it shows:
+For each of **59 tracts** it shows (with superior and inferior optic radiations combined within each hemisphere):
 
 - **where the tract ends**: the endpoint density on a 3D cortical surface that you can rotate;
 - **what those regions do**: the endpoint map is correlated with **104 cognitive topics** from the meta-analytic literature (NeuroQuery LDA topics, decoded with [gradec](https://gradec.readthedocs.io/en/latest/index.html)), for example "language", "visual fixation" or "pain";

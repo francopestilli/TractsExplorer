@@ -10,6 +10,7 @@ leftILF,4
 leftMDLFang,5
 leftMDLFspl,1
 leftMotorCerebellar,3
+leftOpticRadiation,4
 leftSLF1And2,3
 leftSLF3,1
 leftTPC,4
@@ -17,14 +18,13 @@ leftUncinate,2
 leftVOF,4
 leftcingulum,2
 leftfrontoThalamic,2
-leftInferiorOpticRadiation,4
 leftmotorThalamic,3
 leftpArc,5
 leftparietoThalamic,3
-lefttemporoThalamic,5
+lefttemporoThalamic,7
 middleFrontalCC,3
 parietalCC,3
-rightArc,5
+rightArc,6
 rightAslant,2
 rightCST,3
 rightIFOF,2
@@ -32,6 +32,7 @@ rightILF,4
 rightMDLFang,1
 rightMDLFspl,1
 rightMotorCerebellar,3
+rightOpticRadiation,4
 rightSLF1And2,3
 rightSLF3,1
 rightTPC,4
@@ -40,5 +41,5 @@ rightVOF,4
 rightcingulum,2
 rightfrontoThalamic,2
 rightmotorThalamic,3
-rightpArc,5
+rightpArc,6
 rightparietoThalamic,3

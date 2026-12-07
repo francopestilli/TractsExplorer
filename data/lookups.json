@@ -33,7 +33,8 @@
     "contramotorcerebellar": "Contralateral motor-cerebellar",
     "parietocerebellar": "Parieto-cerebellar",
     "occipitocerebellar": "Occipito-cerebellar",
-    "thalamicocerebellar": "Thalamo-cerebellar"
+    "thalamicocerebellar": "Thalamo-cerebellar",
+    "opticradiation": "Optic radiation"
   },
   "view": {
     "keys": [
