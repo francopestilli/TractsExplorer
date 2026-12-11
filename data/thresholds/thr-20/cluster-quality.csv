@@ -1,8 +1,8 @@
-threshold,cohort,mode,requested_n_clusters,actual_n_clusters,n_complete_tracts,silhouette_score,dunn_index,quality_file
-0.2,full_available,joint,2,2,43,0.2702691907464212,0.2270702094665461,cluster-quality.csv
-0.2,full_available,joint,3,3,43,0.34202065392535497,0.22852910289804554,cluster-quality.csv
-0.2,full_available,joint,4,4,43,0.40289255230476867,0.245145121223705,cluster-quality.csv
-0.2,full_available,joint,5,5,43,0.4484928429955327,0.3001638716718036,cluster-quality.csv
-0.2,full_available,joint,6,6,43,0.45920647679249327,0.32547476801641917,cluster-quality.csv
-0.2,full_available,joint,7,7,43,0.4614368749497144,0.35877981266170483,cluster-quality.csv
-0.2,full_available,joint,8,8,43,0.4281499869188295,0.39102942931238655,cluster-quality.csv
+threshold,requested_n_clusters,actual_n_clusters,n_complete_tracts,silhouette_score,dunn_index,selected
+0.2,2,2,44,0.2789646038456271,0.2270702094665484,False
+0.2,3,3,44,0.3496368587685266,0.22852910289804798,False
+0.2,4,4,44,0.40743299789896575,0.24514512122370702,False
+0.2,5,5,44,0.45426038506576794,0.30016387167180614,False
+0.2,6,6,44,0.4649849805001759,0.3254747680164224,False
+0.2,7,7,44,0.46753116184947924,0.39102942931239,True
+0.2,8,8,44,0.43505249197483065,0.25120151979165184,False

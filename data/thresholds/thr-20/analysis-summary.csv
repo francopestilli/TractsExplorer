@@ -1,2 +1,2 @@
-threshold,cohort,mode,n_available_tracts,n_complete_tracts,n_incomplete_tracts,n_clusters_at_cut1_32,cophenetic_correlation
-0.2,full_available,joint,61,43,18,5.0,0.7665940174329816
+threshold,cohort,mode,n_available_tracts,n_complete_tracts,n_incomplete_tracts,selected_k,selected_silhouette,selected_dunn,cluster_cut,cophenetic_correlation
+0.20,full_available,joint,59,44,15,7,0.46753116184947924,0.39102942931239,0.9539711503836494,0.7735117254911754

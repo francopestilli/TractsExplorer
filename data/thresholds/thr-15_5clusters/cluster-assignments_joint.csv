@@ -9,7 +9,7 @@ leftIFOF,5
 leftILF,2
 leftMDLFang,3
 leftMDLFspl,4
-leftSuperiorOpticRadiation,2
+leftOpticRadiation,2
 leftSLF1And2,1
 leftSLF3,4
 leftTPC,2
@@ -17,7 +17,6 @@ leftUncinate,5
 leftVOF,2
 leftcingulum,5
 leftfrontoThalamic,5
-leftInferiorOpticRadiation,2
 leftmotorThalamic,1
 leftpArc,3
 leftparietoThalamic,1
@@ -31,6 +30,7 @@ rightIFOF,5
 rightILF,2
 rightMDLFang,4
 rightMDLFspl,4
+rightOpticRadiation,2
 rightSLF1And2,1
 rightSLF3,4
 rightTPC,2

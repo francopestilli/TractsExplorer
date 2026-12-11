@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE GIFTI SYSTEM "http://www.nitrc.org/frs/download.php/115/gifti.dtd">
+<GIFTI Version="1.0" NumberOfDataArrays="1"><MetaData><MD><Name>AnatomicalStructurePrimary</Name><Value>CortexRight</Value></MD><MD><Name>ParentProvenance</Name><Value>./cortexmap/cortexmap/func/rh.rightbaum_box_1mm_LPI_FiberEndpoint.smooth_3.func.gii:
+/home/danielareyes/Downloads/workbench/bin_linux64/../exe_linux64/wb_command -metric-math '(x+y)' ./cortexmap/cortexmap/func/rh.rightbaum_box_1mm_LPI_FiberEndpoint.smooth_3.func.gii -var x ./cortexmap/cortexmap/func/rh.rightbaum_box_1mm_LPI_FiberEndpoint.smooth_3.func.gii -var y ../data/sub-996782/cortexmap/func/rh.rightbaum_box_1mm_LPI_FiberEndpoint.smooth_3.func.gii</Value></MD><MD><Name>ProgramProvenance</Name><Value>Connectome Workbench
+Type: Command Line Application
+Version: 2.0.0
+Qt Compiled Version: 5.7.0
+Qt Runtime Version: 5.7.0
+Commit: a4824b22b46b2d5afa3e543a483f73faea27bcf5
+Commit Date: 2024-06-14 15:38:26 -0500
+Compiler: g++ (/usr/bin)
+Compiler Version: 4.8.4
+Compiled Debug: NO
+Operating System: Linux
+Compiled with OpenMP: YES</Value></MD><MD><Name>Provenance</Name><Value>/home/danielareyes/Downloads/workbench/bin_linux64/../exe_linux64/wb_command -metric-math '(x/1062)' ./cortexmap/cortexmap/func/rh.rightbaum_box_1mm_LPI_FiberEndpoint.smooth_3.func.gii -var x ./cortexmap/cortexmap/func/rh.rightbaum_box_1mm_LPI_FiberEndpoint.smooth_3.func.gii</Value></MD><MD><Name>WorkingDirectory</Name><Value>/home/danielareyes/Documents/analysis/1_avg/app</Value></MD></MetaData><LabelTable /><DataArray Intent="NIFTI_INTENT_NORMAL" DataType="NIFTI_TYPE_FLOAT32" ArrayIndexingOrder="RowMajorOrder" Dimensionality="1" Encoding="GZipBase64Binary" Endian="LittleEndian" ExternalFileName="" ExternalFileOffset="0" Dim0="163842"><MetaData><MD><Name>Name</Name><Value>rh_rightbaum_box_1mm_LPI_FiberEndpoint, smooth 3</Value></MD><MD><Name>PaletteColorMapping</Name><Value>&lt;PaletteColorMapping Version="1"&gt;
+   &lt;ScaleMode&gt;MODE_AUTO_SCALE_PERCENTAGE&lt;/ScaleMode&gt;
+   &lt;AutoScalePercentageValues&gt;98.000000 2.000000 4.000000 96.000000&lt;/AutoScalePercentageValues&gt;
+   &lt;AutoScaleAbsolutePercentageValues&gt;2.000000 98.000000&lt;/AutoScaleAbsolutePercentageValues&gt;
+   &lt;UserScaleValues&gt;-100.000000 0.000000 0.000000 100.000000&lt;/UserScaleValues&gt;
+   &lt;PaletteName&gt;videen_style&lt;/PaletteName&gt;
+   &lt;InterpolatePalette&gt;true&lt;/InterpolatePalette&gt;
+   &lt;InvertPalette&gt;OFF&lt;/InvertPalette&gt;
+   &lt;DisplayPositiveData&gt;true&lt;/DisplayPositiveData&gt;
+   &lt;DisplayZeroData&gt;false&lt;/DisplayZeroData&gt;
+   &lt;DisplayNegativeData&gt;false&lt;/DisplayNegativeData&gt;
+   &lt;ThresholdTest&gt;THRESHOLD_TEST_SHOW_OUTSIDE&lt;/ThresholdTest&gt;
+   &lt;ThresholdType&gt;THRESHOLD_TYPE_OFF&lt;/ThresholdType&gt;
+   &lt;ThresholdFailureInGreen&gt;false&lt;/ThresholdFailureInGreen&gt;
+   &lt;ThresholdNormalValues&gt;-1.000000 1.000000&lt;/ThresholdNormalValues&gt;
+   &lt;ThresholdMappedValues&gt;-1.000000 1.000000&lt;/ThresholdMappedValues&gt;
+   &lt;ThresholdMappedAvgAreaValues&gt;-1.000000 1.000000&lt;/ThresholdMappedAvgAreaValues&gt;
+   &lt;ThresholdDataName&gt;&lt;/ThresholdDataName&gt;
+   &lt;ThresholdRangeMode&gt;PALETTE_THRESHOLD_RANGE_MODE_FILE&lt;/ThresholdRangeMode&gt;
+   &lt;ThresholdLowHighLinked&gt;false&lt;/ThresholdLowHighLinked&gt;
+   &lt;ThresholdOutlineDrawingMode&gt;OFF&lt;/ThresholdOutlineDrawingMode&gt;
+   &lt;ThresholdOutlineDrawingColor&gt;WHITE&lt;/ThresholdOutlineDrawingColor&gt;
+   &lt;HistogramRangeMode&gt;PALETTE_HISTOGRAM_RANGE_ALL&lt;/HistogramRangeMode&gt;
+   &lt;HistogramBarsVisible&gt;true&lt;/HistogramBarsVisible&gt;
+   &lt;HistogramEnvelopeVisible&gt;false&lt;/HistogramEnvelopeVisible&gt;
+   &lt;HistogramBarsColor&gt;CUSTOM&lt;/HistogramBarsColor&gt;
+   &lt;HistogramEnvelopeColor&gt;RED&lt;/HistogramEnvelopeColor&gt;
+   &lt;HistogramEnvelopeLineWidthPercentage&gt;0.5&lt;/HistogramEnvelopeLineWidthPercentage&gt;
+   &lt;HistogramNumberOfBuckets&gt;100&lt;/HistogramNumberOfBuckets&gt;
+   &lt;NumericFormatMode&gt;AUTO&lt;/NumericFormatMode&gt;
+   &lt;PrecisionDigits&gt;2&lt;/PrecisionDigits&gt;
+   &lt;NumericSubivisions&gt;0&lt;/NumericSubivisions&gt;
+   &lt;ColorBarValuesMode&gt;DATA&lt;/ColorBarValuesMode&gt;
+   &lt;ShowTickMarksSelected&gt;false&lt;/ShowTickMarksSelected&gt;
+&lt;/PaletteColorMapping&gt;</Value></MD></MetaData><CoordinateSystemTransformMatrix><DataSpace>NIFTI_XFORM_UNKNOWN</DataSpace><TransformedSpace>NIFTI_XFORM_UNKNOWN</TransformedSpace><MatrixData>  1.000000   0.000000   0.000000   0.000000
+  0.000000   1.000000   0.000000   0.000000
+  0.000000   0.000000   1.000000   0.000000
+  0.000000   0.000000   0.000000   1.000000</MatrixData></CoordinateSystemTransformMatrix><Data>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</Data></DataArray></GIFTI>

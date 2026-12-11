@@ -19,13 +19,13 @@ TractsExplorer is the interactive companion to *Human white matter tracts aligne
 
 ## The idea in one paragraph
 
-A white matter tract connects distant parts of the cortex. If we know where a tract ends, we can ask what those cortical regions do, using decades of brain-imaging studies summarized as meta-analytic maps. TractsExplorer does this for 61 tracts. For each tract, it correlates the cortical endpoint map with 104 cognitive topic maps. It then groups tracts whose functional profiles look alike, and measures how well the endpoints line up with the networks of six canonical functional atlases.
+A white matter tract connects distant parts of the cortex. If we know where a tract ends, we can ask what those cortical regions do, using decades of brain-imaging studies summarized as meta-analytic maps. TractsExplorer does this for 59 tracts, combining the superior and inferior optic radiation endpoint maps within each hemisphere. For each tract, it correlates the cortical endpoint map with 104 cognitive topic maps. It then groups tracts whose functional profiles look alike, and measures how well the endpoints line up with the networks of six canonical functional atlases.
 
 ## Key terms
 
 | Term | Meaning |
 |---|---|
-| **Tract** | A white matter bundle from the 21-tract taxonomy of [Bullock et al., 2022](https://academic.oup.com/cercor/article/32/20/4524/6528900), split by hemisphere where it applies (61 in total), e.g. *L Arcuate* (`leftArc`). |
+| **Tract** | A white matter bundle from the 21-tract taxonomy of [Bullock et al., 2022](https://academic.oup.com/cercor/article/32/20/4524/6528900), split by hemisphere where it applies; the superior and inferior optic radiations are combined per hemisphere (59 in total), e.g. *L Arcuate* (`leftArc`) or *L Optic radiation* (`leftOpticRadiation`). |
 | **Endpoint map** | Where the tract's streamlines end on the cortex, as a density map on the fsaverage surface. Each tract has two ends, labeled **RAS** and **LPI** after the direction they point; **joint** means both together. |
 | **Topic** | One of 104 NeuroQuery LDA topics, each a set of 40 weighted terms (e.g. *language, linguistic, sentence…*) with a meta-analytic brain map. |
 | **Decoding score (r)** | The Pearson correlation between an endpoint map and a topic map, computed with [gradec](https://gradec.readthedocs.io/en/latest/index.html) (Peraza et al., 2024). Positive means the tract ends where that topic is active. |
@@ -87,7 +87,7 @@ For each network it shows the **Dice overlap**, whether the overlap is significa
 
 ## Thresholds
 
-The **Threshold** menu in the header switches between the endpoint-density thresholds used in the paper (0.05, 0.10, 0.15, 0.20), plus 0.15 on a fixed 43-tract cohort that gives 5 clusters. Each threshold has its own maps, decodings and clustering, so you can see how stable a result is. The menu also shows how many tracts enter the clustering at that threshold.
+The **Threshold** menu in the header switches between endpoint-density thresholds (0.05, 0.10, 0.15, 0.20), plus 0.15 on a fixed 43-tract non-cerebellar cohort that gives 5 clusters. Each threshold has its own maps, decodings and clustering, so you can see how stable a result is. The menu also shows how many tracts enter the clustering at that threshold.
 
 ## Sharing a view
 
@@ -128,7 +128,7 @@ Cluster and tract results include a `view_url` that opens the matching explorer 
 
 1. **Tracts and endpoints.** Tracts are segmented with the [Bullock et al. (2022) brainlife.io app](https://brainlife.io/app/5cc73ef44ed9df00317f6288). Their streamline endpoints are projected to the cortical surface, smoothed, and cut at each density threshold. This gives one RAS and one LPI map per tract on fsaverage.
 2. **Decoding.** Each map (joint, RAS, LPI) is correlated with the 104 NeuroQuery LDA topic maps using gradec, which gives a tract × topic matrix of Pearson r.
-3. **Clustering.** For tracts with complete scores, the distance between two tracts is 1 − r between their joint topic profiles. The tracts are clustered with complete linkage and the tree is cut at 1.32. This runs live in the browser and reproduces the paper's analysis.
+3. **Clustering.** For tracts with complete scores, the distance between two tracts is 1 − r between their joint topic profiles. The tracts are clustered with complete linkage. For the four full cohorts, the cluster count is selected from k=2…8 by the highest silhouette score (ties use the Dunn index); each threshold's cut reproduces that selected-k partition in the browser. The fixed 43-tract cohort uses a cut of 1.32 and gives 5 clusters.
 4. **Network correspondence.** Joint endpoint maps are mapped to fsaverage6 and compared with each atlas network by Dice overlap. Significance comes from spin-test permutations.
 
 The data files and the scripts that build them are described in [data/README.md](../data/README.md).
